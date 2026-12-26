@@ -1,0 +1,13 @@
+# Verification record: 53. OpenAPI and contract-first thinking
+
+Dated evidence for [the lesson](../../chapters/53-openapi-and-contract-first-thinking/README.md). Each entry describes what was run at that time, not the current state of every environment.
+
+## Sources and verification record
+
+Primary sources checked **2026-11-13**: [OpenAPI 3.0.3 specification](https://spec.openapis.org/oas/v3.0.3) (operations, operation IDs, parameters, responses and security schemes), [Fastify Swagger plugin](https://github.com/fastify/fastify-swagger) (dynamic registration and `app.swagger()`), and [OpenAPI Generator TypeScript Fetch](https://openapi-generator.tech/docs/generators/typescript-fetch/) (client-generator scope). Exact response statuses, field shapes and the small audit policy are **exercise design choices**, aligned with Chapters 51–52, not generic OpenAPI guarantees.
+
+**Verified on November 19, 2026.** Fastify 5.12.8 and `@fastify/swagger` 9.9.5 produced the OpenAPI description. The reference passed eight HTTP checks twice. The unsafe variant failed for the missing administrator Bearer requirement. OpenAPI Generator 7.26.0 validated the document and generated a `typescript-fetch` client. Its typed client compiled with TypeScript 5.8.3, read ticket 10 over loopback, updated its status and received 409 when it repeated the stale update. That run used the Swagger fixture's routes. See the [verification record](../README.md).
+
+**Integration source check (2026-11-13):** [Fastify Swagger compatibility and dynamic registration](https://github.com/fastify/fastify-swagger), [Fastify testing](https://fastify.dev/docs/latest/Guides/Testing/) and [validation/serialization](https://fastify.dev/docs/latest/Reference/Validation-and-Serialization/). On Linux x86_64 with Node.js v22.16.0, `node --check` passed for the four newly authored .mjs files; the four focused policy tests passed locally against a matching copy of the contract's checked fields. `npm` dependencies and actual `app.inject()` and `app.swagger()` were **not** run. See [the live status](../README.md) and [local verification queue](../LOCAL-VERIFICATION.md).
+
+**Verified on November 28, 2026:** From a clean Linux x86_64 tree, the 12 local tests, contract checker and Swagger fixture checks passed with Node.js 26.13.1, Fastify 5.12.8 and @fastify/swagger 9.9.5. With pg 8.23.1 and PostgreSQL 18.6, `npm run test:postgres` passed twice against the original Chapter 51 and 52 adapters. A separate SQL check confirmed cleanup after both runs. A pre-existing Chapter 52 schema was preserved, and the newly created Chapter 51 schema was removed when that setup failed. See [reproduction steps](../LOCAL-VERIFICATION.md#verified-openapi-claims-against-postgresql-adapters).

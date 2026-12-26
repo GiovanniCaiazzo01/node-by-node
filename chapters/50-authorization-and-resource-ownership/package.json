@@ -1,0 +1,16 @@
+{
+  "name": "node-by-node-ch50",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "example": "node example.mjs",
+    "test:offline": "node --test policy.test.mjs sql.test.mjs routes.test.mjs",
+    "test:auth": "node --test auth-order.test.mjs",
+    "test": "node check-http.mjs app.mjs",
+    "test:unsafe": "node check-http.mjs unsafe-client-role.mjs"
+  },
+  "dependencies": {
+    "fastify": "5.12.8",
+    "pg": "8.23.1"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "node-by-node-ch49",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "example": "node example.mjs",
+    "test:offline": "node --test auth.test.mjs routes.test.mjs",
+    "test": "node check.mjs app.mjs",
+    "test:starter": "node check.mjs starter.mjs",
+    "test:unsafe": "node check.mjs unsafe-no-revoke.mjs"
+  },
+  "dependencies": {
+    "fastify": "5.12.8",
+    "pg": "8.23.1"
+  }
+}

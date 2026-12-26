@@ -1,0 +1,12 @@
+{
+  "name": "node-by-node-ch56-redis-lab",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "dependencies": { "redis": "6.3.1" },
+  "scripts": {
+    "test:offline": "node --test keyspace.test.mjs",
+    "example": "node example.mjs",
+    "check:redis": "node check.mjs"
+  }
+}

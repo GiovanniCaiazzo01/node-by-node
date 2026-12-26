@@ -1,0 +1,12 @@
+{
+  "name": "node-by-node-ch81-scaling-queue-consumers",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "example": "node example.mjs",
+    "test:offline": "node --test fleet.test.mjs",
+    "demo:live": "node live-demo.mjs"
+  },
+  "dependencies": { "bullmq": "6.7.5", "ioredis": "6.1.0" }
+}

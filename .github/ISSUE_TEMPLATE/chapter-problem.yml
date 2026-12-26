@@ -1,0 +1,22 @@
+name: Problem in a chapter
+description: A wrong claim, a confusing explanation, or a command or checker that fails
+body:
+  - type: input
+    id: chapter
+    attributes:
+      label: Chapter
+      placeholder: 24, or a link to the section
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong or unclear?
+      description: For a technical error, a link to official documentation helps.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Command output and environment
+      description: Only for failing commands. Include your operating system and the output of node --version.

@@ -1,0 +1,10 @@
+{
+  "name": "node-by-node-chapter-22",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node example.js",
+    "test": "node --test check.mjs"
+  }
+}

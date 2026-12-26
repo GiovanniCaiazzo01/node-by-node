@@ -1,0 +1,13 @@
+{
+  "name": "node-by-node-ch19-child-processes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node example.mjs",
+    "test": "node --test check.mjs",
+    "check:solution": "node --test check.mjs",
+    "ipc:example": "node ipc-example.mjs",
+    "ipc:test": "node --test ipc-check.mjs"
+  }
+}

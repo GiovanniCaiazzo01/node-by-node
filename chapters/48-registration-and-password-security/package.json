@@ -1,0 +1,13 @@
+{
+  "name": "node-by-node-ch48",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "example": "node example.mjs",
+    "test:offline": "node --test password.test.mjs",
+    "test": "node check.mjs solution.mjs",
+    "test:starter": "node check.mjs starter.mjs",
+    "test:unsafe": "node check.mjs unsafe-plaintext.mjs"
+  },
+  "dependencies": { "fastify": "5.12.8", "pg": "8.23.1" }
+}

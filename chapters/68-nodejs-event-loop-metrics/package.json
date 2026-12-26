@@ -1,0 +1,11 @@
+{
+  "name": "node-by-node-ch68-event-loop-metrics",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "example": "node example.mjs",
+    "test": "node --test metrics.test.mjs",
+    "check": "node check.mjs solution.mjs"
+  }
+}

@@ -1,0 +1,3 @@
+-- The verifier creates desk_ch31_lab and controls the transaction.
+-- TODO: create the users and tickets tables described in lab.md.
+-- TODO: insert the two users and three tickets with explicit column lists.

@@ -1,0 +1,15 @@
+{
+  "name": "support-desk-typescript-practice",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/example.js",
+    "test": "node check.mjs"
+  },
+  "devDependencies": {
+    "typescript": "7.1.2"
+  }
+}

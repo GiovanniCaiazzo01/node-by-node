@@ -1,0 +1,17 @@
+{
+  "name": "node-by-node-ch44",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "example": "node example-run.mjs",
+    "test": "node check.mjs solution.mjs",
+    "test:starter": "node check.mjs starter.mjs",
+    "test:unsafe": "node check.mjs unsafe-leaky.mjs"
+  },
+  "dependencies": {
+    "fastify": "5.12.8",
+    "@fastify/cors": "11.3.1"
+  }
+}

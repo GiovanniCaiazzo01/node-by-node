@@ -1,0 +1,5 @@
+{
+  "name": "ticket-inspect",
+  "version": "1.0.0",
+  "bin": { "ticket-inspect": "bin.cjs" }
+}

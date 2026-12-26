@@ -1,0 +1,11 @@
+{
+  "name": "node-by-node-ch65-google-oidc",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "example": "node example.mjs",
+    "test": "node --test flow.test.mjs",
+    "check": "node check.mjs solution.mjs",
+    "check:starter": "node check.mjs starter.mjs"
+  }
+}

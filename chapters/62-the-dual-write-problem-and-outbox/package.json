@@ -1,0 +1,11 @@
+{
+  "name": "node-by-node-ch62-outbox",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "example": "node example.mjs",
+    "test": "node --test outbox.test.mjs",
+    "check": "node check.mjs solution.mjs"
+  }
+}

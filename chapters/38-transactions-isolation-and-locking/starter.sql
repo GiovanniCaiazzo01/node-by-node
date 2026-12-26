@@ -1,0 +1,5 @@
+-- The checker begins a transaction and seeds desk_ch38_lab.tickets.
+-- TODO: create savepoint, update ticket 101, undo to savepoint.
+-- TODO: read original revision, then perform an owner-and-revision guarded update.
+-- TODO: retry using the stale revision; this must return zero rows.
+-- TODO: read final ticket 101 revision.

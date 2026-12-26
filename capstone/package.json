@@ -1,0 +1,21 @@
+{
+  "name": "node-by-node-capstone",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node serve.mjs api",
+    "relay": "node serve.mjs relay",
+    "worker": "node serve.mjs worker",
+    "test": "node --test logging.test.mjs recovery.test.mjs",
+    "test:restore": "node --test restore.test.mjs",
+    "measure": "node workload.mjs",
+    "verify:release": "bash release-gate.sh"
+  },
+  "dependencies": {
+    "bullmq": "6.7.5",
+    "fastify": "5.12.8",
+    "ioredis": "6.1.0",
+    "pg": "8.23.1"
+  }
+}

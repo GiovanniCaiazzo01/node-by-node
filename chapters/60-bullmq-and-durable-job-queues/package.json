@@ -1,0 +1,13 @@
+{
+  "name": "node-by-node-ch60-bullmq",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "example": "node example.mjs",
+    "test:offline": "node --test queue.test.mjs",
+    "check": "node check.mjs solution.mjs",
+    "demo:live": "node demo-live.mjs"
+  },
+  "dependencies": { "bullmq": "6.7.5", "ioredis": "6.1.0" }
+}

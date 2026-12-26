@@ -1,0 +1,7 @@
+{
+  "module": "@platformatic/service",
+  "server": { "hostname": "127.0.0.1", "port": "{PORT}" },
+  "runtime": { "managementApi": false },
+  "plugins": { "paths": ["./app.js"] },
+  "service": { "openapi": false }
+}

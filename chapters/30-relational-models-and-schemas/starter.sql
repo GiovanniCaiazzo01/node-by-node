@@ -1,0 +1,5 @@
+-- check.mjs creates desk_ch30_lab before this file runs.
+-- TODO: create users with user_id PRIMARY KEY and required email.
+-- TODO: create tickets with ticket_id PRIMARY KEY, required title,
+--       and required owner_id REFERENCES desk_ch30_lab.users(user_id).
+-- TODO: insert two users and three tickets as described in lab.md.

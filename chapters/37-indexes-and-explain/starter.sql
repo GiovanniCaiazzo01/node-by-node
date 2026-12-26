@@ -1,0 +1,3 @@
+-- The checker creates desk_ch37_lab, loads tickets and controls the transaction.
+-- TODO: create desk_ch37_owner_queue_idx for owner and newest-first time/ID.
+-- TODO: return only the three newest ticket IDs for owner 1, with a tie-breaker.

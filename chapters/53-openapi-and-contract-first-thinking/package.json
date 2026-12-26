@@ -1,0 +1,23 @@
+{
+  "name": "node-by-node-ch53",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "example": "node example.mjs",
+    "generate": "node generate.mjs",
+    "test": "node --test audit.test.mjs compare-fastify.test.mjs && node check.mjs contract.mjs",
+    "test:starter": "node check.mjs starter.mjs",
+    "test:unsafe": "node check.mjs unsafe-undocumented.mjs",
+    "test:fastify": "node check-fastify.mjs",
+    "test:fastify:unsafe": "node check-fastify.mjs --unsafe",
+    "test:postgres": "node check-postgres.mjs"
+  },
+  "dependencies": {
+    "@fastify/swagger": "^9.0.0",
+    "fastify": "^5.0.0",
+    "pg": "8.23.1"
+  }
+}

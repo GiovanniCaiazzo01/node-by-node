@@ -1,0 +1,13 @@
+{
+  "name": "node-by-node-ch58-rate-limiting-and-identity",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "example": "node example.mjs",
+    "test": "node --test limiter.test.mjs",
+    "check": "node check.mjs solution.mjs",
+    "check:starter": "node check.mjs starter.mjs",
+    "test:http": "node check-http.mjs"
+  },
+  "dependencies": { "fastify": "5.12.8", "redis": "6.3.1" }
+}

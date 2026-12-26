@@ -1,0 +1,12 @@
+{
+  "name": "node-by-node-ch74",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test pressure.test.mjs",
+    "measure:postgres": "node postgres-pool.mjs"
+  },
+  "dependencies": {
+    "pg": "8.23.1"
+  }
+}

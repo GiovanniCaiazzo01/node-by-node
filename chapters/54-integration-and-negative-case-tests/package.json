@@ -1,0 +1,16 @@
+{
+  "name": "node-by-node-ch54",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "example": "node example.mjs",
+    "test:offline": "node --test integration.test.mjs",
+    "test": "node check-http.mjs app.mjs",
+    "lab:start": "node --test starter.test.mjs"
+  },
+  "dependencies": {
+    "fastify": "5.12.8",
+    "pg": "8.23.1"
+  }
+}

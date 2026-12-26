@@ -1,0 +1,10 @@
+{
+  "name": "node-by-node-ch72-telemetry",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "example": "node example.mjs",
+    "test": "node --test telemetry.test.mjs"
+  },
+  "engines": { "node": ">=22" }
+}

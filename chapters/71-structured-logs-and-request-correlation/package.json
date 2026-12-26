@@ -1,0 +1,12 @@
+{
+  "name": "node-by-node-ch71-logging",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "example": "node example.mjs",
+    "test:local": "node --test logs.test.mjs",
+    "test:fastify": "node --test fastify.test.mjs"
+  },
+  "dependencies": { "fastify": "5.12.8" }
+}

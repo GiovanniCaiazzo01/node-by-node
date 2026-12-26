@@ -1,0 +1,16 @@
+{
+  "name": "node-by-node-ch46",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "example": "node example.mjs",
+    "example:http": "node example-http.mjs",
+    "test": "node --test service.test.mjs && node check.mjs solution.mjs",
+    "test:offline": "node --test service.test.mjs",
+    "test:starter": "node check.mjs starter.mjs",
+    "test:unsafe": "node check.mjs unsafe-route-policy.mjs"
+  },
+  "dependencies": { "fastify": "5.12.8" }
+}

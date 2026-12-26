@@ -1,0 +1,10 @@
+{
+  "name": "node-by-node-ch14-eventemitter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node example.js",
+    "test": "node check.mjs ./solution.js"
+  }
+}

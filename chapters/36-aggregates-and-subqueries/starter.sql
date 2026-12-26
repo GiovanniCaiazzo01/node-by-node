@@ -1,0 +1,5 @@
+-- The checker creates desk_ch36_lab and seeds the tables.
+-- Write six SELECT statements in the order given in lab.md.
+-- TODO: group by owner; conditional counts; HAVING; distinct after JOIN.
+-- TODO: correlated EXISTS for urgent owner-1 tickets.
+-- TODO: scalar AVG subquery scoped to owner 1.

@@ -1,0 +1,11 @@
+# Verification record: 80. A bounded CPU worker service
+
+Dated evidence for [the lesson](../../chapters/80-a-bounded-cpu-worker-service/README.md). Each entry describes what was run at that time, not the current state of every environment.
+
+## Sources and verification record
+
+Primary documentation checked **2026-11-14**: [Node.js Worker threads](https://nodejs.org/api/worker_threads.html) (`Worker`, `postMessage`, `message`, `error`, `exit`, `terminate` and pool guidance); [Node.js Performance measurement](https://nodejs.org/api/perf_hooks.html) (`performance.now()`); [Node.js HTTP](https://nodejs.org/api/http.html) (`createServer`, response and server closing); [Node.js Don't block the event loop](https://nodejs.org/learn/asynchronous-work/dont-block-the-event-loop). The documentation website displayed Node.js 26.13.1; the actual local runtime was **Node.js v22.16.0**. The request limit, queue capacity, status mapping and retry hint are chosen for teaching.
+
+**Executed on 2026-11-14:** Linux 6.18.57 x86_64, Node.js v22.16.0, npm 10.9.2. Run `node --test pool.test.mjs`, `node example.mjs`, `node check.mjs solution.mjs`, `node check.mjs starter.mjs`, `node check.mjs` and `node --check` on the chapter's `.mjs` files. See [project progress](../README.md) for exact verified outcomes. No PostgreSQL, Fastify, HTTP load-balancer, queue broker, cross-host deployment, sustained stress test, service-level objective or production throughput result is claimed.
+
+**Focused HTTP request-target correction (2026-11-17):** [Node.js v22.16.0 WHATWG URL](https://nodejs.org/download/release/v22.16.0/docs/api/url.html) documents that invalid inputs to `new URL()` throw `TypeError`; [Node.js v22.16.0 HTTP](https://nodejs.org/download/release/v22.16.0/docs/api/http.html) documents the incoming request URL. With Linux x86_64 / Node.js v22.16.0, `node --test request-target.test.mjs` failed against the original server; after the 400 response fix, `node --test pool.test.mjs request-target.test.mjs` and its strict-unhandled-rejections form each passed **10/10**. The raw-input regression uses a real child Node server, a real Worker, and raw TCP; the original independent lab and solution are unchanged. See [project progress](../README.md) for exact provenance.

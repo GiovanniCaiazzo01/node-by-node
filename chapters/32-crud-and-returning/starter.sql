@@ -1,0 +1,6 @@
+-- The checker creates desk_ch32_lab and seeds protected ticket 200.
+-- TODO: insert tickets 201 and 202, RETURNING IDs and default status.
+-- TODO: SELECT user 1's ticket in ID order.
+-- TODO: update ticket 201 with both ID and owner predicates.
+-- TODO: wrong-owner UPDATE and DELETE should return no rows.
+-- TODO: delete ticket 202 with its correct owner, RETURNING its ID.

@@ -1,0 +1,6 @@
+-- The checker creates desk_ch35_lab and loads the seed.
+-- Task 1: join tickets to their owners, restricted to user 1.
+-- Task 2: left-join tags and retain the untagged ticket.
+-- Task 3: only the current owner's billing tickets.
+-- Task 4: a yes/no billing flag with the tag filter inside ON.
+-- Task 5: find user 1 tickets that have no tag associations.

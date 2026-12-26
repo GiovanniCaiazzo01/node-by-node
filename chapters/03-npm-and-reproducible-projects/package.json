@@ -1,0 +1,17 @@
+{
+  "name": "support-desk-npm-practice",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node example.mjs",
+    "test": "node check.mjs",
+    "inspect": "ticket-inspect"
+  },
+  "dependencies": {
+    "ticket-label": "file:./packages/ticket-label"
+  },
+  "devDependencies": {
+    "ticket-inspect": "file:./packages/ticket-inspect"
+  }
+}

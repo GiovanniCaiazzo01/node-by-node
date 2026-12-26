@@ -1,0 +1,11 @@
+{
+  "name": "node-by-node-ch70-memory",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node example.mjs",
+    "test": "node --test memory.test.mjs",
+    "snapshot": "node snapshot.mjs"
+  }
+}

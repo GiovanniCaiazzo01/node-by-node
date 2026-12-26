@@ -1,0 +1,7 @@
+-- The checker creates and seeds desk_ch34_lab and controls rollback.
+-- TODO 1: First page (two owner-1 tickets) by created_at DESC, ticket_id DESC.
+-- TODO 2: Second page via LIMIT 2 OFFSET 2, same sorting.
+-- TODO 3: Second page via cursor (2026-10-05 09:00:00, 101).
+-- TODO 4: Third page via cursor (2026-10-03 08:00:00, 105).
+-- TODO 5: First four tickets by reviewed_at ASC NULLS LAST, ticket_id ASC.
+-- Every query must return only ticket_id.

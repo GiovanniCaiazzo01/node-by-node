@@ -1,0 +1,10 @@
+{
+  "name": "node-by-node-ch09-microtasks",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node order.cjs && node order.mjs && node starvation.mjs",
+    "test": "node --test check.mjs"
+  }
+}

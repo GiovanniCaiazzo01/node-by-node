@@ -1,0 +1,15 @@
+{
+  "name": "node-by-node-ch63",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "example": "node example.mjs",
+    "test:offline": "node --test upload.test.mjs",
+    "test:live": "node --test fastify.test.mjs upload-cancellation.test.mjs"
+  },
+  "dependencies": {
+    "fastify": "5.12.8",
+    "@fastify/multipart": "10.1.8"
+  }
+}

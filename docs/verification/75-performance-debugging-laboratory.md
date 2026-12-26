@@ -1,0 +1,11 @@
+# Verification record: 75. Performance debugging laboratory
+
+Dated evidence for [the lesson](../../chapters/75-performance-debugging-laboratory/README.md). Each entry describes what was run at that time, not the current state of every environment.
+
+## Sources and verification record
+
+Official sources consulted **2026-11-14**: [Node.js: Don't Block the Event Loop](https://nodejs.org/learn/asynchronous-work/dont-block-the-event-loop), [Node.js HTTP server](https://nodejs.org/api/http.html), [Node.js Fetch and AbortSignal](https://nodejs.org/api/globals.html), [Node.js performance timing](https://nodejs.org/api/perf_hooks.html), and [node-postgres pool](https://node-postgres.com/apis/pool). Promise coordination follows [MDN Promise.all](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/all). The response data, two timer-backed reads, 30-ms delay, 8 warm-ups, 24 measured requests, concurrency 4, three paired rounds and 1-second timeout are **lesson choices**, not production defaults.
+
+Actual local commands, recorded observations and scope limitations appear in [project progress](../README.md). No real PostgreSQL, Fastify, Redis, queue, remote host, controlled CPU profile, steady-state service objective or production bottleneck was tested here.
+
+**Focused measured-response verification, 2026-11-15:** A real HTTP 200 server serving a wrong ticket was originally counted **2/2** successful requests by the status-only runner. With the optional validator, it becomes **0/2** successes. The new contract test suite passed **3/3** real HTTP regression tests (wrong ticket, reordered JSON versus wrong type/extra field/media type/malformed JSON, and the existing 64-KiB limit). The Chapter 75 example completed its six measured local HTTP windows with zero failures and checked normal JSON and 502 error bodies. Node syntax checks passed for the new validator, its test, and modified experiment. Linux x86_64, Node v22.16.0. Official references: [strict assertion](https://nodejs.org/download/release/v22.16.0/docs/api/assert.html), [Web Streams](https://nodejs.org/download/release/v22.16.0/docs/api/webstreams.html), [TextDecoder](https://nodejs.org/download/release/v22.16.0/docs/api/util.html). No Fastify, PostgreSQL or deployed service was tested.

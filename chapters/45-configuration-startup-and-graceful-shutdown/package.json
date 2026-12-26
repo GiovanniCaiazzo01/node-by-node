@@ -1,0 +1,16 @@
+{
+  "name": "node-by-node-ch45",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "example": "node example.mjs",
+    "start": "node serve.mjs",
+    "test": "node --test config.test.mjs shutdown.test.mjs && node check.mjs solution.mjs",
+    "test:offline": "node --test config.test.mjs shutdown.test.mjs",
+    "test:starter": "node check.mjs starter.mjs",
+    "test:unsafe": "node check.mjs unsafe-always-ready.mjs"
+  },
+  "dependencies": { "fastify": "5.12.8" }
+}

@@ -1,0 +1,7 @@
+-- The checker creates desk_ch33_lab and seeds nine tickets.
+-- Write five SELECTs that return ticket_id only, ordered by ticket_id.
+-- 1. Owner 1, open or in_progress (group OR with parentheses).
+-- 2. Owner 1, case-insensitive invoice titles.
+-- 3. Owner 1, October 4–5 inclusive as a half-open timestamp window.
+-- 4. Owner 1, resolved without a note.
+-- 5. Owner 1, a literal percent sign in the title.

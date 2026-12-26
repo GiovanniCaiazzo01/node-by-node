@@ -1,0 +1,12 @@
+# Disposable, loopback-only teaching server. The service defines no named Redis volume.
+services:
+  redis:
+    image: redis:8.2.11-alpine
+    command: ["redis-server", "--save", "", "--appendonly", "no"]
+    ports:
+      - "127.0.0.1:16379:6379"
+    healthcheck:
+      test: ["CMD-SHELL", "redis-cli --raw ping | grep -qx PONG"]
+      interval: 1s
+      timeout: 2s
+      retries: 30

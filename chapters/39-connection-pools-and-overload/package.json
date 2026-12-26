@@ -1,0 +1,13 @@
+{
+  "name": "node-by-node-ch39",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test admission.test.mjs",
+    "example": "node example.mjs",
+    "check": "node check.mjs"
+  },
+  "dependencies": {
+    "pg": "8.23.1"
+  }
+}

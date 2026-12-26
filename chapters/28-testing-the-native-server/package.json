@@ -1,0 +1,13 @@
+{
+  "name": "node-by-node-chapter-28",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node example.mjs",
+    "test": "node check.mjs",
+    "test:reference": "node --test solution.test.mjs",
+    "test:starter": "node --test starter.test.mjs",
+    "experiment": "node load.mjs"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "node-by-node-ch55",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node gate.mjs",
+    "test:security": "node --test security.test.mjs",
+    "check": "node check.mjs",
+    "check:unsafe": "node check.mjs unsafe-unscoped.mjs"
+  }
+}

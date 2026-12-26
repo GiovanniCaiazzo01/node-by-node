@@ -1,0 +1,5 @@
+-- Version 1 exists. The checker owns BEGIN and ROLLBACK.
+-- TODO: add priority integer, while keeping urgency.
+-- TODO: backfill the old tickets using urgency.
+-- TODO: set default 2; enforce 1..3 and NOT NULL.
+-- TODO: record migration version 2 as the final statement.
